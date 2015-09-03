@@ -3,10 +3,10 @@
 ### Installation
 
 * Windows
-*- installer version
-*- compiling with Microsoft Visual C++
+  * installer version
+  * compiling with Microsoft Visual C++
 * Linux
-* * packages
-* * compiling from sources
+ * packages
+ * compiling from sources
 * Mac
 
